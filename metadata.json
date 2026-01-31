@@ -1,0 +1,8 @@
+{
+  "name": "CloudNote AI - Ghi chú đồng bộ thông minh",
+  "description": "Ứng dụng ghi chú hiện đại với tính năng đồng bộ thời gian thực, tóm tắt bằng AI, chuyển đổi giọng nói thành văn bản và phân loại thông minh.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
